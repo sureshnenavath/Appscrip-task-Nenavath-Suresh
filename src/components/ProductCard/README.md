@@ -1,0 +1,1 @@
+This folder contains the ProductCard component and styles.
